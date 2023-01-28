@@ -21,6 +21,9 @@
 - Oscar
   - lade till garfield
 
+- Josefin
+  - lade till så att text rörde sig i about sidan.
+
 - danyeal
   - lade till något som frösvann
 
